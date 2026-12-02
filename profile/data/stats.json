@@ -1,45 +1,45 @@
 {
   "login": "DavidAbril411",
-  "generatedAt": "2026-12-01T07:44:10.690Z",
+  "generatedAt": "2026-12-02T14:26:53.990Z",
   "since": "2025-03-19",
   "followers": 1,
   "publicRepos": 20,
   "stars": 1,
   "forks": 0,
-  "contributionsLastYear": 765,
-  "commitsLastYear": 106,
-  "pullRequests": 46,
+  "contributionsLastYear": 779,
+  "commitsLastYear": 117,
+  "pullRequests": 49,
   "issues": 2,
   "languages": [
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "pct": 29.2
+      "pct": 27.9
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "pct": 21.9
+      "pct": 20.8
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "pct": 15.1
-    },
-    {
-      "name": "Python",
-      "color": "#3572A5",
-      "pct": 13.6
+      "pct": 14.5
     },
     {
       "name": "Java",
       "color": "#b07219",
-      "pct": 10.2
+      "pct": 13
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "pct": 12.9
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "pct": 5.4
+      "pct": 5.1
     }
   ],
   "topRepos": [
